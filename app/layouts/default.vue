@@ -3,6 +3,13 @@
 
     <AppNavbar />
 
+    <!-- Seasonal ribbon: remove this block after Christmas -->
+    <div v-if="$route.path === '/' || $route.path === '/products'" class="christmas-ribbon">
+      <i class="bi bi-stars" aria-hidden="true"></i>
+      <span>Esta Navidad, regala el sabor de Veracruz</span>
+      <i class="bi bi-gift" aria-hidden="true"></i>
+    </div>
+
     <main class="container mt-4 mb-5">
       <slot />
     </main>

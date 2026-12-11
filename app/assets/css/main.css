@@ -2267,3 +2267,169 @@ body {
         grid-column: auto;
     }
 }
+
+/* Seasonal Christmas ribbon */
+.christmas-ribbon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .85rem;
+    padding: .7rem 1rem;
+    background: linear-gradient(110deg, #173d2c, #234d36 35%, #650d18 75%, #480911);
+    border-bottom: 2px solid #cba65e;
+    color: #fff8e8;
+    font-size: .9rem;
+    font-weight: 600;
+    text-align: center;
+}
+.christmas-ribbon i { color: #f0ce83; flex-shrink: 0; font-size: 1.15rem; }
+
+/* Permanent Faja de Oro promotion */
+.faja-promotion {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: center;
+    gap: clamp(1.5rem, 4vw, 4rem);
+    padding: clamp(1.25rem, 4vw, 3rem);
+    border-radius: 20px;
+    background: radial-gradient(ellipse at top right, #782328, #420b10 70%);
+    color: #fff8e8;
+    box-shadow: var(--cafe88-shadow-md);
+}
+.faja-eyebrow { color: #e8c47b; font-size: .8rem; font-weight: 700; letter-spacing: .13em; text-transform: uppercase; }
+.faja-promotion h2 { font-size: clamp(1.9rem, 3.5vw, 3rem); font-weight: 800; line-height: 1.15; margin: .85rem 0 1.25rem; }
+.faja-promotion p { color: #f5e5d8; line-height: 1.8; }
+.faja-promotion-button { background: #f2dfb5; color: #420b10; font-weight: 700; padding: .8rem 1.25rem; margin-top: .5rem; }
+.faja-promotion-button:hover, .faja-promotion-button:focus { background: #fff1d2; color: #420b10; }
+.faja-promotion-art { min-width: 0; text-align: center; }
+.faja-promotion-art img { display: block; width: 100%; max-width: 400px; height: auto; margin: auto; border-radius: 12px; box-shadow: 0 12px 30px #0004; }
+@media (max-width: 767.98px) {
+    .faja-promotion { grid-template-columns: minmax(0, 1fr); }
+    .faja-promotion-copy { text-align: center; }
+    .christmas-ribbon { font-size: .78rem; gap: .5rem; }
+}
+
+
+/* ==================================================
+   Hero quality features
+   ================================================== */
+
+.hero-quality-features {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 1rem 1.75rem;
+
+    margin-top: 2rem;
+    padding-top: 1.5rem;
+
+    border-top: 1px solid rgba(231, 198, 126, 0.25);
+}
+
+.hero-quality-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+
+    color: #fff5e4;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.hero-quality-item i {
+    color: #e7c67e;
+    font-size: 1.25rem;
+}
+
+@media (max-width: 767.98px) {
+    .hero-quality-features {
+        justify-content: center;
+        gap: 1rem;
+        margin-top: 1.5rem;
+        padding-top: 1.25rem;
+    }
+
+    .hero-quality-item {
+        font-size: 0.75rem;
+    }
+
+    .hero-quality-item i {
+        font-size: 1.1rem;
+    }
+}
+
+/* ==================================================
+   Homepage products heading
+   ================================================== */
+
+.home-products-heading {
+    text-align: center;
+    margin: 3.5rem auto 2.5rem;
+}
+
+.home-products-eyebrow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+
+    color: #987039;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 0.85rem;
+}
+
+.home-products-eyebrow::before,
+.home-products-eyebrow::after {
+    content: "";
+    width: 36px;
+    height: 1px;
+    background: #bd9855;
+}
+
+.home-products-heading h2 {
+    color: #321408;
+    font-size: clamp(1.8rem, 3vw, 2.5rem);
+    font-weight: 700;
+    letter-spacing: -0.025em;
+    margin-bottom: 0.75rem;
+}
+
+.home-products-heading p {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #78675d;
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.home-products-accent {
+    width: 48px;
+    height: 3px;
+    margin: 1.5rem auto 0;
+    background: #bd9855;
+    border-radius: 3px;
+}
+
+@media (max-width: 575.98px) {
+    .home-products-heading {
+        margin: 2.5rem auto 2rem;
+    }
+
+    .home-products-eyebrow {
+        font-size: 0.65rem;
+        letter-spacing: 0.1em;
+        gap: 0.5rem;
+    }
+
+    .home-products-eyebrow::before,
+    .home-products-eyebrow::after {
+        width: 20px;
+    }
+
+    .home-products-heading p {
+        font-size: 0.85rem;
+    }
+}

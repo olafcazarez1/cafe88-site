@@ -2,7 +2,7 @@
   <div>
 
     <!-- Hero -->
-    <section class="hero-section rounded-4 p-5 mb-5">
+    <!-- <section class="hero-section rounded-4 p-5 mb-5">
       <div class="row align-items-center">
 
         <div class="col-md-7">
@@ -30,10 +30,42 @@
         </div>
 
       </div>
+    </section> -->
+
+    <!-- Faja de Oro promotion -->
+    <section class="faja-promotion mb-5" aria-labelledby="faja-title">
+      <div class="faja-promotion-copy">
+        <span class="faja-eyebrow">Faja de Oro · Café88</span>
+        <h2 id="faja-title">Una tradición que sabe a Veracruz</h2>
+        <p>Descubre el sabor del café cultivado bajo la sombra del bosque de niebla de Chocamán, Veracruz.</p>
+        <p>Tradición, calidad y pasión en cada taza.</p>
+        <NuxtLink to="/products" class="btn faja-promotion-button">Descubre nuestros productos</NuxtLink>
+
+        <div class="hero-quality-features">
+          <div class="hero-quality-item">
+            <i class="bi bi-geo-alt"></i>
+            <span>Veracruzano</span>
+          </div>
+
+          <div class="hero-quality-item">
+            <i class="bi bi-leaf"></i>
+            <span>Orgánico</span>
+          </div>
+
+          <div class="hero-quality-item">
+            <i class="bi bi-award"></i>
+            <span>Gourmet</span>
+          </div>
+        </div>
+      </div>
+      <div class="faja-promotion-art">
+        <img src="/images/faja-de-oro.webp" width="928" height="1152" loading="lazy"
+          alt="El orgullo de Faja de Oro: café orgánico Café88 y sus reconocimientos de 2009 y 2012.">
+      </div>
     </section>
 
     <!-- Trust badges -->
-    <section class="row text-center mb-5">
+    <!-- <section class="row text-center mb-5">
 
       <div class="col-md-4 mb-3">
         <div class="trust-badge">
@@ -56,19 +88,28 @@
         </div>
       </div>
 
-    </section>
+    </section> -->
 
     <!-- Products -->
     <section class="mb-5">
 
-      <div class="text-center mb-4">
-        <h2 class="fw-bold">
-          Nuestros Productos
+      <div class="home-products-heading">
+
+        <div class="home-products-eyebrow">
+          Descubre nuestra esencia
+        </div>
+
+        <h2>
+          El sabor de nuestra tierra
         </h2>
 
-        <p class="text-muted">
-          Café veracruzano y productos gourmet elaborados con tradición.
+        <p>
+          Café de altura y productos gourmet que llevan
+          la esencia de Veracruz a tu mesa.
         </p>
+
+        <div class="home-products-accent"></div>
+
       </div>
 
       <div class="row g-4">
