@@ -59,8 +59,47 @@
         </div>
       </div>
       <div class="faja-promotion-art">
-        <img src="/images/faja-de-oro.webp" width="928" height="1152" loading="lazy"
-          alt="El orgullo de Faja de Oro: café orgánico Café88 y sus reconocimientos de 2009 y 2012.">
+
+        <img src="/images/cafe88-hero.png" alt="Café orgánico Café88 Faja de Oro, cultivado en Veracruz."
+          fetchpriority="high" decoding="async">
+
+        <!-- Recognitions -->
+        <div class="faja-recognitions">
+
+          <h3 class="faja-recognitions-title">
+            Reconocimientos
+          </h3>
+
+          <div class="faja-recognitions-grid">
+
+            <div class="faja-recognition">
+              <i class="bi bi-award" aria-hidden="true"></i>
+              <div>
+                <strong>Premio a la cosecha</strong>
+                <small>Finalista · 2009</small>
+              </div>
+            </div>
+
+            <div class="faja-recognition">
+              <i class="bi bi-award" aria-hidden="true"></i>
+              <div>
+                <strong>Excellence Cup</strong>
+                <small>Finalista · 2012</small>
+              </div>
+            </div>
+
+            <div class="faja-recognition">
+              <i class="bi bi-award" aria-hidden="true"></i>
+              <div>
+                <strong>2º Premio CAFECOL</strong>
+                <small>Finalista · 2012</small>
+              </div>
+            </div>
+
+          </div>
+
+        </div>
+
       </div>
     </section>
 

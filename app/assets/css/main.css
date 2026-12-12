@@ -2301,14 +2301,146 @@ body {
 .faja-promotion p { color: #f5e5d8; line-height: 1.8; }
 .faja-promotion-button { background: #f2dfb5; color: #420b10; font-weight: 700; padding: .8rem 1.25rem; margin-top: .5rem; }
 .faja-promotion-button:hover, .faja-promotion-button:focus { background: #fff1d2; color: #420b10; }
-.faja-promotion-art { min-width: 0; text-align: center; }
-.faja-promotion-art img { display: block; width: 100%; max-width: 400px; height: auto; margin: auto; border-radius: 12px; box-shadow: 0 12px 30px #0004; }
+.faja-promotion-art {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+
+.faja-promotion-art img {
+    display: block;
+    width: 100%;
+    max-width: 480px;
+    height: auto;
+
+    object-fit: contain;
+
+    background: transparent;
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    filter: none;
+}
+
 @media (max-width: 767.98px) {
-    .faja-promotion { grid-template-columns: minmax(0, 1fr); }
+    .faja-promotion {
+        grid-template-columns: minmax(0, 1fr);
+        padding: 1.25rem;
+        gap: 1.25rem;
+        border-radius: 16px;
+    }
+
     .faja-promotion-copy { text-align: center; }
+    .faja-promotion h2 {
+        font-size: clamp(1.75rem, 5vw, 2.25rem);
+        margin: .65rem 0 1rem;
+    }
+    .faja-promotion p {
+        font-size: .9rem;
+        line-height: 1.65;
+        margin-bottom: .75rem;
+    }
+    .faja-promotion-button {
+        font-size: .85rem;
+        padding: .75rem 1rem;
+    }
+    .faja-promotion-art img { max-width: 320px; }
     .christmas-ribbon { font-size: .78rem; gap: .5rem; }
 }
 
+/* ==================================================
+   Faja de Oro - Recognitions
+   ================================================== */
+
+.faja-recognitions {
+    width: 100%;
+    max-width: 540px;
+    margin: 0.5rem auto 0;
+}
+
+.faja-recognitions-title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+
+    margin: 0 0 0.75rem;
+
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 1px;
+    color: #efd49a;
+}
+
+.faja-recognitions-title::before,
+.faja-recognitions-title::after {
+    content: "";
+    flex: 1;
+    height: 1px;
+    background: rgba(239, 212, 154, 0.3);
+}
+
+.faja-recognitions-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.5rem;
+}
+
+.faja-recognition {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    padding: 0 0.25rem;
+    text-align: left;
+}
+
+.faja-recognition i {
+    flex-shrink: 0;
+    font-size: 1.5rem;
+    color: #e5bd73;
+}
+
+.faja-recognition strong {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 500;
+    line-height: 1.4;
+    color: #fff5e6;
+}
+
+.faja-recognition small {
+    display: block;
+    font-size: 0.65rem;
+    line-height: 1.4;
+    color: #efd49a;
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+    .faja-recognitions-title {
+        font-size: .78rem;
+        margin-bottom: .65rem;
+    }
+    .faja-recognitions-grid { gap: .35rem; }
+    .faja-recognition {
+        flex-direction: column;
+        justify-content: flex-start;
+        text-align: center;
+        gap: .25rem;
+        padding: 0;
+    }
+    .faja-recognition i { font-size: 1.2rem; }
+    .faja-recognition strong { font-size: .7rem; }
+    .faja-recognition small { font-size: .65rem; }
+}
 
 /* ==================================================
    Hero quality features
@@ -2344,17 +2476,20 @@ body {
 @media (max-width: 767.98px) {
     .hero-quality-features {
         justify-content: center;
-        gap: 1rem;
-        margin-top: 1.5rem;
-        padding-top: 1.25rem;
+        gap: .5rem;
+        flex-wrap: nowrap;
+        margin-top: 1.25rem;
+        padding-top: .85rem;
     }
 
     .hero-quality-item {
-        font-size: 0.75rem;
+        font-size: .7rem;
+        gap: .25rem;
+        white-space: nowrap;
     }
 
     .hero-quality-item i {
-        font-size: 1.1rem;
+        font-size: .95rem;
     }
 }
 
@@ -2431,5 +2566,45 @@ body {
 
     .home-products-heading p {
         font-size: 0.85rem;
+    }
+}
+
+/* ==================================================
+   Faja de Oro - Desktop alignment
+   ================================================== */
+
+@media (min-width: 768px) {
+
+    .faja-promotion {
+        align-items: stretch;
+    }
+
+    .faja-promotion-copy {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: center;
+    }
+
+    .faja-promotion-art {
+        justify-content: space-between;
+    }
+
+    .faja-promotion-copy .faja-eyebrow {
+        margin-top: auto;
+    }
+
+    .faja-promotion .hero-quality-features {
+        width: 100%;
+        margin-top: auto;
+        padding-top: 1.25rem;
+        padding-bottom: 0;
+        min-height: 57px;
+        align-items: flex-end;
+    }
+
+    .faja-recognitions {
+        /* margin-top: 1.5rem; */
+        min-height: 57px;
     }
 }

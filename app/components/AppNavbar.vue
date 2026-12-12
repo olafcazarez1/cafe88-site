@@ -3,11 +3,11 @@
     <div class="container">
 
       <NuxtLink class="navbar-brand d-flex align-items-center" to="/">
-        <img src="/images/logo.jpeg" alt="Cafe88" height="42" class="me-2 navbar-logo">
+        <img src="/images/logo.png" alt="Cafe88" height="48" class="me-2 navbar-logo">
 
-        <span class="fw-bold">
-          Cafe88
-        </span>
+        <!-- <span class="fw-bold">
+          Café88
+        </span> -->
       </NuxtLink>
 
       <div class="d-flex align-items-center ms-auto">
