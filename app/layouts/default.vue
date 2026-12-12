@@ -14,6 +14,8 @@
       <slot />
     </main>
 
+    <ChristmasPromotion />
+
     <a href="https://wa.me/522299063799" class="whatsapp-support-button" target="_blank" rel="noopener noreferrer">
       <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="currentColor"
         aria-hidden="true">
